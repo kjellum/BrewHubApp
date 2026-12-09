@@ -71,6 +71,7 @@ BrewHub er en webapp som fungerer i nettleseren og kan legges på hjemskjermen s
 
 | Versjon | Hva er nytt |
 |---|---|
+| **2.7.1** | **Gi tilbakemelding:** Et GitHub-ikon øverst i appen og en knapp i «Slik fungerer BrewHub» tar deg rett hit, så du kan melde feil eller foreslå noe nytt. |
 | **2.7** | **Min kaffe:** En personlig koppteller med kaffeknapp nederst til høyre. Du ser dagens kopper og en ukegraf, og alt lagres bare på din enhet. |
 | **2.6** | **Påminnelse om å installere appen:** Etter at du har satt på din første kanne, foreslår BrewHub å legge appen på hjemskjermen, med egen veiledning for iPhone og Mac. |
 | **2.5** | **Del-knapp på forsiden** og forbedringer bak kulissene for administratorer. |
