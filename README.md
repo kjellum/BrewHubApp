@@ -71,6 +71,7 @@ BrewHub er en webapp som fungerer i nettleseren og kan legges på hjemskjermen s
 
 | Versjon | Hva er nytt |
 |---|---|
+| **2.9** | **Mine kontorer:** Stjernemerk kontorene du bruker, bytt mellom dem med ett trykk på kontornavnet, og velg et startkontor som appen åpner automatisk. |
 | **2.8** | **Flere traktere:** Kontorer med flere kaffetraktere kan trakte flere kanner samtidig. Hver kanne får sin egen nedtelling, og du ser hvor mange traktere som er ledige. |
 | **2.7.1** | **Gi tilbakemelding:** Et GitHub-ikon øverst i appen og en knapp i «Slik fungerer BrewHub» tar deg rett hit, så du kan melde feil eller foreslå noe nytt. |
 | **2.7** | **Min kaffe:** En personlig koppteller med kaffeknapp nederst til høyre. Du ser dagens kopper og en ukegraf, og alt lagres bare på din enhet. |
