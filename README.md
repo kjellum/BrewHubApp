@@ -71,6 +71,7 @@ BrewHub er en webapp som fungerer i nettleseren og kan legges på hjemskjermen s
 
 | Versjon | Hva er nytt |
 |---|---|
+| **2.14** | **Del til ansatte eller gjester:** Del-knappen har fått egne faner for ansatte og gjester, så det er lett å dele riktig lenke – og tydelig at ansattlenken gir full tilgang. |
 | **2.13** | **Gjestevisning:** En egen visning og plakat til møterom og besøkende som viser kannene og pågående trakting – uten at noen kan sette på kaffe derfra. |
 | **2.12** | **Plakat i A5:** Infoplakaten ved trakteren kan nå også skrives ut som to A5-plakater på ett A4-ark, med klippelinje i midten. |
 | **2.11** | **Merker:** Samle merker når du setter på kaffe med kallenavn – som Morgenfugl, Fredagshelt, Redningsmann og 100 kanner. Se merkene dine i kallenavn-vinduet og hele kontorets merker i statistikken. |
