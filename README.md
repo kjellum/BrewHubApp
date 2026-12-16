@@ -71,6 +71,7 @@ BrewHub er en webapp som fungerer i nettleseren og kan legges på hjemskjermen s
 
 | Versjon | Hva er nytt |
 |---|---|
+| **2.12** | **Plakat i A5:** Infoplakaten ved trakteren kan nå også skrives ut som to A5-plakater på ett A4-ark, med klippelinje i midten. |
 | **2.11** | **Merker:** Samle merker når du setter på kaffe med kallenavn – som Morgenfugl, Fredagshelt, Redningsmann og 100 kanner. Se merkene dine i kallenavn-vinduet og hele kontorets merker i statistikken. |
 | **2.10** | **Hvor mye er igjen?** Et lite kanneikon viser om det trolig er mye, litt eller ingenting igjen i kannen, basert på hvor mye kontoret pleier å drikke. Trykk på ikonet for forklaring. |
 | **2.9** | **Mine kontorer:** Stjernemerk kontorene du bruker, bytt mellom dem med ett trykk på kontornavnet, og velg et startkontor som appen åpner automatisk. |
