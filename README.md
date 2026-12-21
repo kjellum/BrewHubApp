@@ -71,6 +71,7 @@ BrewHub er en webapp som fungerer i nettleseren og kan legges på hjemskjermen s
 
 | Versjon | Hva er nytt |
 |---|---|
+| **2.15** | **Plakater:** Ny knapp «Plakater» på kontorsiden med alle plakatene samlet – blant annet en ny plakat som oppfordrer kollegene til å si fra når de setter på kaffe. |
 | **2.14** | **Del til ansatte eller gjester:** Del-knappen har fått egne faner for ansatte og gjester, så det er lett å dele riktig lenke – og tydelig at ansattlenken gir full tilgang. |
 | **2.13** | **Gjestevisning:** En egen visning og plakat til møterom og besøkende som viser kannene og pågående trakting – uten at noen kan sette på kaffe derfra. |
 | **2.12** | **Plakat i A5:** Infoplakaten ved trakteren kan nå også skrives ut som to A5-plakater på ett A4-ark, med klippelinje i midten. |
